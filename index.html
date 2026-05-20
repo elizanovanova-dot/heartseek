@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heart Seek - Minerals</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@200;300;400&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="texture-archive" onclick="changeTexture(1)">
+            <div class="texture-container">
+                <img src="images/texture.jpeg" class="texture-slide active" alt="">
+                <img src="images/texture2.jpeg" class="texture-slide" alt="">
+                <img src="images/texture3.jpg" class="texture-slide" alt="">
+                <img src="images/texture4.jpg" class="texture-slide" alt="">
+                <img src="images/texture5.jpg" class="texture-slide" alt="">
+                <img src="images/texture7.jpg" class="texture-slide" alt="">
+            </div>
+        </div>
+
+        <div class="header-content-right">
+            <h1>What does <br> your heart <br> seek <br> today</h1>
+            <p class="subtitle">
+                Crystals and stones are not mysticism, but<br>
+                natural instruments of perception
+            </p>
+        </div>
+    </header>
+
+    <div class="container">
+        <main class="stone-gallery">
+           <div class="stone-item" data-stone="malachite">
+    <img src="images/12.png" alt="">
+    <span>Malachite</span>
+    <p class="properties">Balance · Vitality · Transformation</p>
+    <p class="depth-index">Depth: 50 – 300m</p>
+</div>
+
+<div class="stone-item" data-stone="angelite">
+    <img src="images/13.png" alt="">
+    <span>Angelite</span>
+    <p class="properties">Peace · Communication · Serenity</p>
+    <p class="depth-index">Depth: 200 – 500m</p>
+</div>
+
+<div class="stone-item" data-stone="agate">
+    <img src="images/3.png" alt="">
+    <span>Agate</span>
+    <p class="properties">Harmony · Stability · Grounding</p>
+    <p class="depth-index">Depth: 100 – 500m</p>
+</div>
+
+<div class="stone-item" data-stone="hematite">
+    <img src="images/11.png" alt="">
+    <span>Hematite</span>
+    <p class="properties">Strength · Courage · Protection</p>
+    <p class="depth-index">Depth: 300 – 1000m</p>
+</div>
+
+<div class="stone-item" data-stone="fluorite">
+    <img src="images/5.png" alt="">
+    <span>Fluorite</span>
+    <p class="properties">Focus · Clarity · Order</p>
+    <p class="depth-index">Depth: 1 – 3km</p>
+</div>
+
+<div class="stone-item" data-stone="pyrite">
+    <img src="images/1.png" alt="">
+    <span>Pyrite</span>
+    <p class="properties">Protection · Willpower · Action</p>
+    <p class="depth-index">Depth: 500 – 2000m</p>
+</div>
+
+<div class="stone-item" data-stone="prehnite">
+    <img src="images/6.png" alt="">
+    <span>Prehnite</span>
+    <p class="properties">Healing · Awareness · Intuition</p>
+    <p class="depth-index">Depth: 2 – 5km</p>
+</div>
+
+<div class="stone-item" data-stone="rose_quartz">
+    <img src="images/7.png" alt="">
+    <span>Rose Quartz</span>
+    <p class="properties">Love · Tenderness · Compassion</p>
+    <p class="depth-index">Depth: 3 – 10km</p>
+</div>
+
+<div class="stone-item" data-stone="aventurine">
+    <img src="images/8.png" alt="">
+    <span>Aventurine</span>
+    <p class="properties">Optimism · Luck · Opportunity</p>
+    <p class="depth-index">Depth: 2 – 6km</p>
+</div>
+
+<div class="stone-item" data-stone="rock_crystal">
+    <img src="images/10.png" alt="">
+    <span>Rock Crystal</span>
+    <p class="properties">Clarity · Focus · Insight</p>
+    <p class="depth-index">Depth: 3 – 12km</p>
+</div>
+
+<div class="stone-item" data-stone="unakite">
+    <img src="images/14.png" alt="">
+    <span>Unakite</span>
+    <p class="properties">Balance · Healing · Growth</p>
+    <p class="depth-index">Depth: 5 – 15km</p>
+</div>
+
+<div class="stone-item" data-stone="citrine">
+    <img src="images/2.png" alt="">
+    <span>Citrine</span>
+    <p class="properties">Joy · Abundance · Confidence</p>
+    <p class="depth-index">Depth: 4 – 12km</p>
+</div>
+
+<div class="stone-item last-row" data-stone="garnet">
+    <img src="images/4.png" alt="">
+    <span>Garnet</span>
+    <p class="properties">Passion · Desire · Devotion</p>
+    <p class="depth-index">Depth: 10 – 25km</p>
+</div>
+
+<div class="stone-item last-row" data-stone="bismuth">
+    <img src="images/9.png" alt="">
+    <span>Bismuth</span>
+    <p class="properties">Transformation · Creativity · Connection</p>
+    <p class="depth-index">Depth: 15 – 35km</p>
+</div>
+        </main>
+    </div>
+
+    <script>
+        let currentTexture = 0;
+        function changeTexture(direction = 1) {
+            const textures = document.querySelectorAll('.texture-slide');
+            if (textures.length === 0) return;
+            textures[currentTexture].classList.remove('active');
+            currentTexture = (currentTexture + direction + textures.length) % textures.length;
+            textures[currentTexture].classList.add('active');
+        }
+        setInterval(() => changeTexture(1), 30000);
+    </script>
+    <footer class="main-footer">
+    <div class="footer-container">
+        <p class="footer-text">
+            My name is Liza, and I’m just a student who loves stones and crystals. <br><br>
+            I decided to create this website based on my fascination with minerals and the way these extraordinary crystals are formed in nature. While working on this project, I discovered many new and interesting things, and I wanted to share them through this small digital archive. <br><br>
+            You don’t have to believe in mysticism to feel something around stones and crystals. I believe they carry an immense amount of energy: the energy of time, pressure, temperature, and nature itself. Every mineral forms over thousands, sometimes millions, of years through complex processes deep within the Earth. <br><br>
+            Perhaps that is why many people feel a sense of calm, focus, or inner strength when surrounded by stones and crystals. Sometimes, simply entering a space filled with minerals is enough to feel their presence and understand how much power is hidden within them. <br><br>
+            I like to think of the relationship between a person and a stone as a kind of synergy: the mineral carries the energy of its origin, while the person fills it with personal meaning, emotions, and memories. <br><br>
+            This website is an attempt to convey that feeling through form, color, text, and structure.
+        </p>
+    </div>
+</footer>
+<div id="modal-malachite" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <img class="modal-texture" src="images/texture-malachite.jpg" alt="">
+        <h2 class="modal-title">MALACHITE / Cu₂CO₃(OH)₂</h2>
+        <p class="modal-description">A copper carbonate mineral formed through the weathering of copper deposits.
+Its layered green bands form through changing mineral concentrations during growth.
+</p>
+    </div>
+</div>
+
+<div id="modal-angelite" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <img class="modal-texture" src="images/texture-angelite.jpg" alt="">
+        <h2 class="modal-title">ANGELITE / CaSO₄</h2>
+        <p class="modal-description">A soft blue form of anhydrite formed through the compression of calcium sulfate over time.</p>
+    </div>
+</div>
+
+<div id="modal-agate" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <img class="modal-texture" src="images/texture-agate.jpg" alt="">
+        <h2 class="modal-title">AGATE / SiO₂</h2>
+        <p class="modal-description">A layered form of chalcedony formed as silica-rich water slowly fills volcanic cavities.
+Its bands develop gradually over long geological periods.
+</p>
+    </div>
+</div>
+
+<div id="modal-hematite" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <img class="modal-texture" src="images/texture-hematite.jpg" alt="">
+        <h2 class="modal-title">HEMATITE / Fe₂O₃</h2>
+        <p class="modal-description">An iron oxide mineral formed through oxidation in sedimentary and volcanic environments.
+ Its metallic surface can appear mirror-like when polished.</p>
+    </div>
+</div>
+
+<div id="modal-fluorite" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <img class="modal-texture" src="images/texture-fluorite.jpeg" alt="">
+        <h2 class="modal-title">FLUORITE / CaF₂</h2>
+        <p class="modal-description">Formed in hydrothermal environments where mineral-rich fluids cool and crystallize.
+Fluorite often develops layered cubic structures with naturally shifting bands of color.
+</p>
+    </div>
+</div>
+
+<div id="modal-pyrite" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <img class="modal-texture" src="images/texture-pyrite.jpg" alt="">
+        <h2 class="modal-title">PYRITE / FeS₂</h2>
+        <p class="modal-description">An iron sulfide mineral formed in sedimentary rocks, hydrothermal veins, and volcanic environments.
+Its metallic surface reflects light intensely, giving the stone its distinctive golden appearance.
+</p>
+    </div>
+</div>
+
+<div id="modal-prehnite" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <img class="modal-texture" src="images/texture-prehnite.jpg" alt="">
+        <h2 class="modal-title">PREHNITE / Ca₂Al(AlSi₃O₁₀)(OH)₂</h2>
+        <p class="modal-description">Typically formed in volcanic rocks through low-temperature hydrothermal processes.
+Prehnite often develops soft, translucent formations with smooth rounded surfaces.
+</p>
+    </div>
+</div>
+
+<div id="modal-rose_quartz" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <img class="modal-texture" src="images/texture-rosequartz.avif" alt="">
+        <h2 class="modal-title">ROSE QUARTZ / SiO₂</h2>
+        <p class="modal-description">A pink variety of quartz colored by microscopic mineral inclusions within the crystal structure.
+ Its cloudy translucency softens light and gives the stone its gentle appearance.
+</p>
+    </div>
+</div>
+
+<div id="modal-aventurine" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <img class="modal-texture" src="images/texture-aventurine.jpg" alt="">
+        <h2 class="modal-title">AVENTURINE / SiO₂</h2>
+        <p class="modal-description">A quartzite characterized by tiny mineral inclusions that create a shimmering optical effect known as aventurescence.
+Its reflective glow shifts subtly as the stone moves.
+</p>
+    </div>
+</div>
+
+<div id="modal-rock_crystal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <img class="modal-texture" src="images/texture-rockcrystal.jpg" alt="">
+        <h2 class="modal-title">ROCK CRYSTAL / SiO₂</h2>
+        <p class="modal-description">A transparent variety of quartz formed through the slow crystallization of silica-rich solutions deep within the Earth.
+Its clear structure allows light to pass through with almost no distortion, giving the crystal its glass-like appearance.
+</p>
+    </div>
+</div>
+
+<div id="modal-unakite" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <img class="modal-texture" src="images/texture-unakite.jpg" alt="">
+        <h2 class="modal-title">UNAKITE / Ca₂(Al,Fe)₃(SiO₄)₃OH</h2>
+        <p class="modal-description">A metamorphic rock composed of pink feldspar, green epidote, and quartz, formed under pressure and heat.
+Its contrasting colors come from the natural combination of multiple minerals.
+</p>
+    </div>
+</div>
+
+<div id="modal-citrine" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <img class="modal-texture" src="images/texture-citrine.jpg" alt="">
+        <h2 class="modal-title">CITRINE / SiO₂</h2>
+        <p class="modal-description">A quartz variety formed under heat and pressure, often colored by traces of iron.
+Its warm golden tones emerge through natural geological transformation over time.
+</p>
+    </div>
+</div>
+
+<div id="modal-garnet" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <img class="modal-texture" src="images/texture-garnet.jpeg" alt="">
+        <h2 class="modal-title">GARNET / X₃Y₂(SiO₄)₃</h2>
+        <p class="modal-description">A mineral group formed under intense heat and pressure deep within metamorphic rocks.
+ Garnets are known for their dense crystal structure and their deep, saturated color.
+</p>
+    </div>
+</div>
+
+<div id="modal-bismuth" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <img class="modal-texture" src="images/texture-bismuth.jpg" alt="">
+        <h2 class="modal-title">BISMUTH / Bi</h2>
+        <p class="modal-description">A crystalline metal that forms geometric stepped structures during cooling and solidification.
+Its iridescent rainbow surface forms through natural oxidation on the metal.
+</p>
+    </div>
+</div>
+
+<script>
+const stoneItems = document.querySelectorAll(".stone-item");
+const closeBtns = document.querySelectorAll(".close-modal");
+
+stoneItems.forEach(item => {
+    item.addEventListener("click", () => {
+        const stoneName = item.getAttribute("data-stone");
+        const modal = document.getElementById("modal-" + stoneName);
+        if (modal) {
+            modal.style.display = "block";
+            document.body.style.overflow = "hidden";
+        }
+    });
+});
+
+closeBtns.forEach(btn => {
+    btn.onclick = (event) => {
+        const modal = event.target.closest(".modal");
+        if (modal) {
+            modal.style.display = "none";
+            document.body.style.overflow = "auto";
+        }
+    }
+});
+
+window.onclick = (event) => {
+    if (event.target.classList.contains("modal")) {
+        event.target.style.display = "none";
+        document.body.style.overflow = "auto";
+    }
+};
+</script>
+</body>
+</html>
